@@ -11,7 +11,7 @@ Then:
 1. **Say "Find my shop: Northwind Heating, Fairview"** (your shop's name and town). Claude finds it, or shows a
    short list to pick from.
 2. **Say yes to add it.** Nothing is added until you do.
-3. **Say "Show me my report."** A first report takes a few minutes.
+3. **Say "Show me my report."** A first report takes a few minutes, and you can see each part as soon as it's in.
 
 Every button, step by step: [Connect Claude](https://recursivesystems.dev/docs/claude/). Already a Recursive
 Systems client? Your business is already there: skip to step 3.
@@ -53,8 +53,8 @@ other times of day, up to 8 checks or 7 days) and a **monthly report**. Both are
 ## Email
 
 You may get an email when your first report is ready and, if you turned them on, when monitoring ends or a monthly
-report is available. Once you have added a business, we may send you marketing email about our services; the
-unsubscribe link in it turns that off and nothing else.
+report is available. Before you add your first business, Claude tells you that we may send you marketing email
+about our services; the unsubscribe link in it turns that off and nothing else.
 
 ## Your data
 
@@ -66,8 +66,8 @@ report. If something in your report looks wrong and you say yes, Claude can also
 no names or numbers in it.
 
 What we keep, who we share it with and how to have it deleted is in the
-[Privacy Notice](https://recursivesystems.dev/privacy/#privacy-notice). Adding a business means you agree to the
-[Terms of Service](https://recursivesystems.dev/terms/).
+[Privacy Notice](https://recursivesystems.dev/privacy/#privacy-notice). You agree to the
+[Terms of Service](https://recursivesystems.dev/terms/) when you connect Recursive Systems and allow it in Claude.
 
 ## Help
 

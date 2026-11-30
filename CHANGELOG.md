@@ -14,3 +14,4 @@ First release.
   search by service and town; the questions the AI tools were asked.
 - Monitoring (more Google Maps checks at other times of day) and a monthly report, both off until you turn them on.
 - Your account's report emails and marketing email can be turned on or off from Claude.
+- A first report's parts come in one by one: Claude gives you what is ready and says when the rest is due.
