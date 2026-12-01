@@ -53,8 +53,8 @@ other times of day, up to 8 checks or 7 days) and a **monthly report**. Both are
 ## Email
 
 You may get an email when your first report is ready and, if you turned them on, when monitoring ends or a monthly
-report is available. Before you add your first business, Claude tells you that we may send you marketing email
-about our services; the unsubscribe link in it turns that off and nothing else.
+report is available. We may also send you marketing email about our services; the unsubscribe link in it turns that
+off and nothing else.
 
 ## Your data
 
