@@ -31,7 +31,8 @@ Answers are short. Ask for more detail whenever you want it.
 
 An account covers one business that you add, at a time. Your first one can be added any time. To follow a
 different one, the first is removed; you can switch to a different business once a calendar month, and go back to
-one you had before any time. Each location is its own business. Adding and removing happen only when you say yes.
+one you had before if we still cover it. Each location is its own business. Adding and removing happen only when you
+say yes.
 
 ## What's in your report
 
